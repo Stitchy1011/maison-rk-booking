@@ -1,0 +1,49 @@
+.rbc-calendar {
+    color: #4a1f2b;
+}
+
+
+.rbc-toolbar button {
+    color: #7b1e35;
+    border-color: #ead8d2;
+    border-radius: 999px;
+}
+
+
+.rbc-toolbar button:hover {
+    background: #fff8f3;
+}
+
+
+.rbc-toolbar button.rbc-active {
+    background: #7b1e35;
+    color: white;
+}
+
+
+.rbc-header {
+    background: #fff8f3;
+    color: #7b1e35;
+    padding: 12px;
+    font-weight: 600;
+}
+
+
+.rbc-today {
+    background: #fff3e8;
+}
+
+
+.rbc-off-range-bg {
+    background: #faf7f2;
+}
+
+
+.rbc-time-slot {
+    border-color: #f2e5df;
+}
+
+
+.rbc-day-bg {
+    border-color: #f2e5df;
+}
